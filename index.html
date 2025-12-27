@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Planet 9 Visual Sandbox</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="sim-canvas"></canvas>
+      <div id="ui-overlay">
+        <h1>Planet 9 Sandbox</h1>
+        
+        <div class="control-group">
+          <button id="btn-play">Pause</button>
+          <button id="btn-reset-view">Reset View</button>
+        </div>
+
+        <div class="control-group">
+          <label>Speed <span id="val-speed">1.0</span>x</label>
+          <input type="range" id="slider-speed" min="0.1" max="10" step="0.1" value="1.0">
+        </div>
+
+        <div class="control-group">
+            <label>Influence <span id="val-influence">0</span></label>
+            <input type="range" id="slider-influence" min="0" max="0.5" step="0.01" value="0">
+        </div>
+
+        <div class="control-group">
+            <label>Noise <span id="val-noise">0.05</span></label>
+            <input type="range" id="slider-noise" min="0" max="0.3" step="0.01" value="0.05">
+        </div>
+        
+        <div class="control-group">
+             <label>Bodies: <span id="val-count">800</span></label>
+             <div class="row">
+                <input type="range" id="slider-count" min="300" max="2000" step="100" value="800">
+                <button id="btn-regen">Regen</button>
+             </div>
+        </div>
+
+        <div class="presets">
+          <button class="preset-btn" data-preset="calm">Calm</button>
+          <button class="preset-btn" data-preset="strong">Strong</button>
+          <button class="preset-btn" data-preset="chaotic">Chaotic</button>
+          <button class="preset-btn" data-preset="cinematic">Cinematic</button>
+        </div>
+        
+        <div class="metrics">
+            <div id="metric-r">Clustering R: 0.00</div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
